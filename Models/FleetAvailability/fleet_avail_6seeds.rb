@@ -231,9 +231,10 @@ def err_msg
   warn "\tAlpha and Beta for Repair Distribution (double) (double)"
   warn "\tNumber of days to run (int)"
   warn "\tOutput type: f=full, s=summary (f/s)"
+  warn "\n\t-r|--rnseeds: (optional) provide 6 comma-separated long integer random number seeds"  
   # warn "\tOptionally, an integer can be provided for seeding the simulation"
-  # warn "\nExample 1: ruby #{File.basename($0)} 50 2 0.01 90 0.8 0.95 0.2 1.5 50 s \n"
-  # warn "\nExample 2: ruby #{File.basename($0)} 50 2 0.01 90 0.8 0.95 0.2 1.5 50 f 9876543\n"
+  warn "\nExample 1: ruby #{File.basename($0)} 50 2 0.01 90 0.8 0.95 0.2 1.5 50 s \n"
+  warn "\nExample 2: ruby #{File.basename($0)} 50 2 0.01 90 0.8 0.95 0.2 1.5 50 f -r 12345,56789,9876543,654321,1010101,777888999\n"
   STDERR.puts
 end
 
@@ -242,8 +243,8 @@ OptionParser.new do |opts|
   opts.banner = "Usage: #{$PROGRAM_NAME} [-h|--help] [filenames...[]"
   opts.on("-r", "--rnseeds seed1,seed2,seed3,seed4,seed5,seed6", Array, "Provide six comma-separated integer random number seeds") do |rnseeds|
     # options[:rnseeds] = rnseeds.map(&:to_i) # Convert each element to Integer
-   pp rnseeds.map
-   pp rnseeds
+   # pp rnseeds.map
+   # pp rnseeds
     options[:rngs] = rnseeds.map do |seed|
       Xoroshiro::Random.new(seed: seed.to_i) # Convert each element to integer to seed rng
     end

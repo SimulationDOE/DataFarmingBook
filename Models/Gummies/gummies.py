@@ -6,7 +6,7 @@ from os.path import basename
 #notes: launch_to_land_distance is measured from gummy's position
 #d1 is horizontal distance from base of books to gummy's position
 #d2 is horizontal distance from gummy's position to base of catapult
-G = 32.2 * 12
+G = 32.17405 * 12
 
 def gummylaunch(
     book_height = 2.5,
@@ -17,7 +17,7 @@ def gummylaunch(
     color = 'green',
     reps = 1
 ):
-    print('book_height,book_qty,position,color,v_mean,v_sd,d1,d2,d3,launch_to_land_distance')
+    print('book_height,book_qty,position,color,v_mean,v_cv,v_sd,d1,d2,d3,launch_to_land_distance')
     v_sd = v_mean * v_cv
     rng = np.random.default_rng()
     for _ in range(reps):
@@ -39,7 +39,7 @@ def gummylaunch(
         d3 = distance - d2
         print(
             f"{book_height},{book_qty},{position},{color}," +
-            f"{v_mean:.2f},{v_sd:.2f},{book_to_launch:.2f}," +
+            f"{v_mean:.2f},{v_cv:.4f},{v_sd:.4f},{book_to_launch:.2f}," +
             f"{d2:.2f},{d3:.2f},{distance:.2f}"
         )
 
