@@ -1,0 +1,20 @@
+---
+:headers: false
+:replicate: 1
+:stack: 3
+:centerdup: false
+:specs:
+- :id: max_vehicles
+  :min: 60
+  :max: 75
+  :decimals: 0
+- :id: max_maintainers
+  :min: 2
+  :max: 10
+  :decimals: 0
+  :disc: 9
+- :id: maintenance_cycle_in_days
+  :min: 30
+  :max: 360
+  :decimals: 0
+:design: :nolh

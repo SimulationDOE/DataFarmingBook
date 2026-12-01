@@ -1,0 +1,39 @@
+---
+:headers: false
+:replicate: 1
+:stack: 1
+:centerdup: false
+:specs:
+- :id: breakdown_rate
+  :min: 0.001
+  :max: 0.01
+  :decimals: 4
+- :id: maint_param1
+  :min: 0
+  :max: 0.25
+  :decimals: 4
+- :id: maint_param2
+  :min: 0.5
+  :max: 1
+  :decimals: 4
+- :id: prob_standard_maintenance
+  :min: 0.8
+  :max: 0.9
+  :decimals: 4
+- :id: repair_param1
+  :min: 2.5185
+  :max: 3.1805
+  :decimals: 4
+- :id: repair_param2
+  :min: 2.5123
+  :max: 5.0305
+  :decimals: 4
+- :id: prob_standard_repair
+  :min: 0.8
+  :max: 0.9
+  :decimals: 4
+- :id: repair_nonstd_multiplier
+  :min: 4
+  :max: 10
+  :decimals: 4
+:design: :fbs

@@ -1,0 +1,27 @@
+---
+:headers: false
+:replicate: 1
+:stack: 1
+:center: false
+:specs:
+- :id: book_height
+  :min: 1
+  :max: 3
+  :decimals: 2
+- :id: num_books
+  :min: 1
+  :max: 3
+  :decimals: 0
+- :id: position
+  :min: 7
+  :max: 11
+  :decimals: 2
+- :id: velocity_mean
+  :min: 40
+  :max: 50
+  :decimals: 2
+- :id: velocity_cv
+  :min: 0.01
+  :max: 0.1
+  :decimals: 4
+:design: :nolh

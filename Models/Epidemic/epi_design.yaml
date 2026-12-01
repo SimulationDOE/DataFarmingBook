@@ -1,12 +1,12 @@
 ---
-:headers: true
+:headers: false
 :replicate: 1
 :stack: 1
 :center: false
 :specs:
 - :id: n_reps
-  :min: 10
-  :max: 10
+  :min: 1
+  :max: 1
   :decimals: 0
 - :id: Population
   :min: 2000
